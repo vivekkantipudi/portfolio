@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="K Vivek Vardhan – AWS Cloud Engineer, DevOps Enthusiast and Backend Developer. Building scalable cloud-native applications with AWS and modern DevOps practices." />
+  <meta name="keywords" content="AWS Cloud Engineer, DevOps, Backend Developer, Python, Docker, Kubernetes, Lambda, DynamoDB, Serverless, Flask" />
+  <meta name="author" content="K Vivek Vardhan" />
+  <meta property="og:title" content="K Vivek Vardhan | AWS Cloud Engineer & DevOps" />
+  <meta property="og:description" content="Building scalable cloud-native applications with AWS and modern DevOps practices." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>K Vivek Vardhan | AWS Cloud Engineer &amp; DevOps</title>
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- AOS – Animate On Scroll -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+  <!-- ───── Loading Screen ───── -->
+  <div id="loading-screen">
+    <div class="loader-content">
+      <div class="loader-logo"><span class="c">&lt;</span>VV<span class="c">/&gt;</span></div>
+      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+      <p class="loader-text">Initializing Cloud Systems...</p>
+    </div>
+  </div>
+
+  <!-- ───── Scroll Progress Bar ───── -->
+  <div id="scroll-progress"></div>
+
+  <!-- ───── Navbar ───── -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>VV<span class="logo-bracket">/&gt;</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"          class="nav-link active">Home</a></li>
+        <li><a href="#about"         class="nav-link">About</a></li>
+        <li><a href="#skills"        class="nav-link">Skills</a></li>
+        <li><a href="#experience"    class="nav-link">Experience</a></li>
+        <li><a href="#projects"      class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#coding"        class="nav-link">Coding</a></li>
+        <li><a href="#education"     class="nav-link">Education</a></li>
+        <li><a href="#contact"       class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="/download-resume" class="btn-resume" download>
+        <i class="fas fa-download"></i> Resume
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ───── Page Content ───── -->
+  <main>{% block content %}{% endblock %}</main>
+
+  <!-- ───── Footer ───── -->
+  <footer id="footer">
+    <div class="footer-glow"></div>
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo"><span class="logo-bracket">&lt;</span>VV<span class="logo-bracket">/&gt;</span></div>
+          <p>Building scalable cloud-native applications<br>with AWS and modern DevOps practices.</p>
+          <div class="footer-socials">
+            <a href="https://github.com/vivekkantipudi" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/vivek-vardhan-k-710b61290" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:vivekkantipudi09@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Expertise</h4>
+          <ul>
+            <li><a href="#skills">AWS Cloud</a></li>
+            <li><a href="#skills">DevOps &amp; CI/CD</a></li>
+            <li><a href="#skills">Python Backend</a></li>
+            <li><a href="#projects">Serverless Apps</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#coding">Competitive Programming</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 K Vivek Vardhan. All rights reserved.</p>
+        <p>Built with <span class="heart">&#9829;</span> using <span class="tech-pill">Python Flask</span> &amp; <span class="tech-pill">Vanilla CSS</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ───── Scroll To Top ───── -->
+  <button id="scroll-top" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- ───── CDN Libraries ───── -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.16/typed.umd.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

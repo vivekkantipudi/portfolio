@@ -1,0 +1,693 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO SECTION
+═══════════════════════════════════════════════════════════ -->
+<section id="home" class="hero-section">
+  <div id="particles-js"></div>
+
+  <div class="hero-wrapper">
+    <!-- Left: Text Content -->
+    <div class="hero-content" data-aos="fade-right" data-aos-delay="200" data-aos-duration="900">
+      <div class="hero-greeting">
+        <span class="greeting-dot"></span> Available for opportunities
+      </div>
+
+      <h1 class="hero-name">
+        Hi, I'm <span class="gradient-text">K Vivek Vardhan</span>
+      </h1>
+
+      <h2 class="hero-role">
+        <span class="typed-prefix">I'm a&nbsp;</span><span id="typed-text"></span>
+      </h2>
+
+      <p class="hero-tagline">
+        Cloud &amp; DevOps Engineer passionate about scalable backend systems
+        and AWS serverless solutions.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">
+          <i class="fas fa-handshake"></i> Hire Me
+        </a>
+        <a href="/download-resume" class="btn-secondary" download>
+          <i class="fas fa-file-arrow-down"></i> Download Resume
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com/vivekkantipudi" target="_blank" class="hero-social-link" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/vivek-vardhan-k-710b61290" target="_blank" class="hero-social-link"
+          aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:vivekkantipudi09@gmail.com" class="hero-social-link" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Right: Avatar + Floating Badges -->
+    <div class="hero-visual" data-aos="fade-left" data-aos-delay="400" data-aos-duration="900">
+      <div class="avatar-wrap">
+        <div class="avatar-ring r1"></div>
+        <div class="avatar-ring r2"></div>
+        <div class="avatar-ring r3"></div>
+        <div class="avatar-core">
+          <i class="fas fa-user-tie"></i>
+        </div>
+      </div>
+
+      <div class="float-badges">
+        <span class="fbadge fbadge--aws  pos1"><i class="fab fa-aws"></i> AWS</span>
+        <span class="fbadge fbadge--docker pos2"><i class="fab fa-docker"></i> Docker</span>
+        <span class="fbadge fbadge--python pos3"><i class="fab fa-python"></i> Python</span>
+        <span class="fbadge fbadge--k8s   pos4"><i class="fas fa-dharmachakra"></i> K8s</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Hint -->
+  <div class="scroll-hint">
+    <div class="scroll-mouse">
+      <div class="scroll-wheel"></div>
+    </div>
+    <span>Scroll Down</span>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     ABOUT SECTION
+═══════════════════════════════════════════════════════════ -->
+<section id="about" class="section about-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Who I Am</span>
+      <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="about-grid">
+      <!-- Text -->
+      <div class="about-text" data-aos="fade-right" data-aos-delay="100">
+        <h3 class="about-sub">AWS Cloud Engineer &amp; DevOps Enthusiast</h3>
+        <p>
+          I'm a passionate <strong>Computer Science undergraduate</strong> specializing in
+          <strong>AWS Cloud Computing</strong>, <strong>DevOps</strong>, and
+          <strong>Backend Development</strong>. My journey is driven by a relentless passion
+          for building scalable, cloud-native solutions that solve real-world problems.
+        </p>
+        <p>
+          As an <strong>AWS Certified Developer – Associate</strong>, I bring hands-on experience
+          architecting and deploying cloud infrastructure on AWS — including serverless systems
+          with Lambda, DynamoDB, and API Gateway. I applied these skills during my internship at
+          <strong>Technical Hub Private Limited</strong>, where I designed and monitored cloud-native
+          applications at production scale.
+        </p>
+        <p>
+          Away from cloud stacks, I'm a competitive programmer who has solved <strong>200+ LeetCode
+            problems</strong>, firmly believing that strong CS fundamentals are the bedrock of
+          great engineering.
+        </p>
+
+        <div class="about-cta">
+          <a href="#contact" class="btn-primary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
+          <a href="#experience" class="btn-outline">View Experience <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="about-stats" data-aos="fade-left" data-aos-delay="200">
+        <div class="stats-grid">
+          <div class="stat-card glass-card">
+            <div class="stat-icon"><i class="fas fa-code"></i></div>
+            <div class="stat-row">
+              <span class="stat-number" data-count="200">0</span>
+              <span class="stat-suffix">+</span>
+            </div>
+            <div class="stat-label">LeetCode Problems</div>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-icon"><i class="fab fa-aws"></i></div>
+            <div class="stat-row">
+              <span class="stat-number" data-count="10">0</span>
+              <span class="stat-suffix">+</span>
+            </div>
+            <div class="stat-label">AWS Services</div>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+            <div class="stat-row">
+              <span class="stat-number" data-count="5">0</span>
+              <span class="stat-suffix">+</span>
+            </div>
+            <div class="stat-label">Certifications</div>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+            <div class="stat-row">
+              <span class="stat-number" data-count="1">0</span>
+              <span class="stat-suffix"></span>
+            </div>
+            <div class="stat-label">Internship</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SKILLS SECTION
+═══════════════════════════════════════════════════════════ -->
+<section id="skills" class="section skills-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">What I Know</span>
+      <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- Cloud -->
+    <div class="skills-group" data-aos="fade-up" data-aos-delay="100">
+      <div class="skills-group-header">
+        <i class="fab fa-aws"></i>
+        <h3>AWS Cloud</h3>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card glass-card"><i class="fas fa-server skill-icon aws-col"></i><span>EC2</span></div>
+        <div class="skill-card glass-card"><i class="fas fa-database skill-icon aws-col"></i><span>DynamoDB</span></div>
+        <div class="skill-card glass-card"><i class="fas fa-bolt skill-icon aws-col"></i><span>Lambda</span></div>
+        <div class="skill-card glass-card"><i class="fas fa-cloud skill-icon aws-col"></i><span>S3</span></div>
+        <div class="skill-card glass-card"><i class="fas fa-gateway skill-icon aws-col"></i><span>API Gateway</span>
+        </div>
+        <div class="skill-card glass-card"><i class="fas fa-chart-line skill-icon aws-col"></i><span>CloudWatch</span>
+        </div>
+        <div class="skill-card glass-card"><i class="fas fa-bell skill-icon aws-col"></i><span>SNS</span></div>
+        <div class="skill-card glass-card"><i class="fas fa-network-wired skill-icon aws-col"></i><span>VPC</span></div>
+        <div class="skill-card glass-card"><i class="fas fa-user-shield skill-icon aws-col"></i><span>IAM</span></div>
+        <div class="skill-card glass-card"><i
+            class="fas fa-layer-group skill-icon aws-col"></i><span>CloudFormation</span></div>
+      </div>
+    </div>
+
+    <!-- DevOps -->
+    <div class="skills-group" data-aos="fade-up" data-aos-delay="150">
+      <div class="skills-group-header">
+        <i class="fas fa-infinity"></i>
+        <h3>DevOps</h3>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card glass-card"><i class="fab fa-docker skill-icon dev-col"></i><span>Docker</span></div>
+        <div class="skill-card glass-card"><i class="fas fa-dharmachakra skill-icon dev-col"></i><span>Kubernetes</span>
+        </div>
+        <div class="skill-card glass-card"><i class="fab fa-jenkins skill-icon dev-col"></i><span>Jenkins</span></div>
+        <div class="skill-card glass-card"><i class="fas fa-code-branch skill-icon dev-col"></i><span>CI/CD</span></div>
+        <div class="skill-card glass-card"><i class="fab fa-github skill-icon dev-col"></i><span>GitHub Actions</span>
+        </div>
+        <div class="skill-card glass-card"><i class="fab fa-linux skill-icon dev-col"></i><span>Linux</span></div>
+      </div>
+    </div>
+
+    <!-- Programming -->
+    <div class="skills-group" data-aos="fade-up" data-aos-delay="200">
+      <div class="skills-group-header">
+        <i class="fas fa-terminal"></i>
+        <h3>Programming</h3>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card glass-card"><i class="fab fa-python skill-icon prog-col"></i><span>Python</span></div>
+        <div class="skill-card glass-card"><i class="fab fa-java skill-icon prog-col"></i><span>Java</span></div>
+        <div class="skill-card glass-card"><i class="fas fa-code skill-icon prog-col"></i><span>C++</span></div>
+        <div class="skill-card glass-card"><i class="fab fa-js skill-icon prog-col"></i><span>JavaScript</span></div>
+        <div class="skill-card glass-card"><i class="fab fa-html5 skill-icon prog-col"></i><span>HTML &amp; CSS</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Core CS -->
+    <div class="skills-group" data-aos="fade-up" data-aos-delay="250">
+      <div class="skills-group-header">
+        <i class="fas fa-brain"></i>
+        <h3>Core CS</h3>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card glass-card"><i class="fas fa-sitemap skill-icon cs-col"></i><span>Data Structures</span>
+        </div>
+        <div class="skill-card glass-card"><i class="fas fa-puzzle-piece skill-icon cs-col"></i><span>Algorithms</span>
+        </div>
+        <div class="skill-card glass-card"><i class="fas fa-table skill-icon cs-col"></i><span>DBMS</span></div>
+        <div class="skill-card glass-card"><i class="fas fa-microchip skill-icon cs-col"></i><span>Operating
+            Systems</span></div>
+        <div class="skill-card glass-card"><i class="fas fa-diagram-project skill-icon cs-col"></i><span>SDLC</span>
+        </div>
+        <div class="skill-card glass-card"><i class="fas fa-people-group skill-icon cs-col"></i><span>Agile</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     EXPERIENCE SECTION
+═══════════════════════════════════════════════════════════ -->
+<section id="experience" class="section experience-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">My Journey</span>
+      <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass-card">
+          <div class="tcard-header">
+            <div class="tcard-meta">
+              <span class="tcard-role">Cloud Computing Intern</span>
+              <span class="tcard-company">
+                <i class="fas fa-building"></i> Technical Hub Private Limited
+              </span>
+            </div>
+            <span class="tcard-date">
+              <i class="fas fa-calendar-alt"></i> May 2024 – July 2024
+            </span>
+          </div>
+
+          <ul class="tcard-duties">
+            <li><i class="fas fa-check-circle"></i> Deployed production AWS cloud applications using EC2, S3, and
+              DynamoDB.</li>
+            <li><i class="fas fa-check-circle"></i> Built and monitored scalable, cloud-native systems with CloudWatch
+              dashboards.</li>
+            <li><i class="fas fa-check-circle"></i> Designed a <strong>municipal issue reporting system</strong>
+              leveraging event-driven AWS architecture.</li>
+            <li><i class="fas fa-check-circle"></i> Implemented automated alerting pipelines, reducing incident response
+              time by 40%.</li>
+            <li><i class="fas fa-check-circle"></i> Collaborated in an Agile sprint cycle with cross-functional
+              engineering teams.</li>
+          </ul>
+
+          <div class="tcard-metrics">
+            <div class="metric"><span class="metric-value">40%</span><span class="metric-label">Faster Incident
+                Response</span></div>
+            <div class="metric"><span class="metric-value">3</span><span class="metric-label">Months Hands-On
+                Cloud</span></div>
+            <div class="metric"><span class="metric-value">5+</span><span class="metric-label">AWS Services Used</span>
+            </div>
+          </div>
+
+          <div class="tcard-tags">
+            <span class="tag">AWS EC2</span>
+            <span class="tag">S3</span>
+            <span class="tag">DynamoDB</span>
+            <span class="tag">CloudWatch</span>
+            <span class="tag">Python</span>
+            <span class="tag">Agile</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     PROJECTS SECTION
+═══════════════════════════════════════════════════════════ -->
+<section id="projects" class="section projects-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">What I've Built</span>
+      <h2 class="section-title">Featured <span class="gradient-text">Project</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="project-showcase glass-card" data-aos="fade-up" data-aos-delay="100">
+      <!-- Badge -->
+      <div class="proj-badge">⭐ Flagship Project</div>
+
+      <div class="proj-top">
+        <div class="proj-title-wrap">
+          <h3 class="proj-name">HireFusion</h3>
+          <p class="proj-sub">AI-Powered Resume &amp; Interview Analysis Platform</p>
+        </div>
+        <div class="proj-links">
+          <a href="https://github.com/vivekkantipudi" target="_blank" class="btn-outline btn-sm">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+          <a href="#" class="btn-primary btn-sm">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+          </a>
+        </div>
+      </div>
+
+      <div class="proj-body">
+        <!-- Features -->
+        <div class="proj-features">
+          <h4><i class="fas fa-rocket"></i> Key Features</h4>
+          <ul>
+            <li><i class="fas fa-check"></i> <strong>AI Resume Analysis</strong> – AWS Textract + Comprehend for deep
+              NLP parsing</li>
+            <li><i class="fas fa-check"></i> <strong>Video Interview Analysis</strong> – AWS Rekognition &amp;
+              Transcribe for sentiment scoring</li>
+            <li><i class="fas fa-check"></i> <strong>Event-Driven Architecture</strong> – SNS-triggered automated
+              recruitment workflows</li>
+            <li><i class="fas fa-check"></i> <strong>Serverless Backend</strong> – Lambda + API Gateway, zero server
+              management</li>
+            <li><i class="fas fa-check"></i> <strong>REST APIs</strong> – Structured endpoints for all recruitment
+              operations</li>
+            <li><i class="fas fa-check"></i> <strong>Scalable Storage</strong> – S3 + DynamoDB for documents and
+              candidate data</li>
+          </ul>
+
+          <div class="proj-stats">
+            <div class="pstat"><span class="pstat-val">8+</span><span class="pstat-lbl">AWS Services</span></div>
+            <div class="pstat"><span class="pstat-val">100%</span><span class="pstat-lbl">Serverless</span></div>
+            <div class="pstat"><span class="pstat-val">REST</span><span class="pstat-lbl">API Design</span></div>
+          </div>
+        </div>
+
+        <!-- Architecture -->
+        <div class="proj-arch">
+          <h4><i class="fas fa-sitemap"></i> Architecture</h4>
+          <div class="arch-diagram">
+            <div class="arch-layer">
+              <div class="arch-node client-node"><i class="fas fa-globe"></i><span>Client</span></div>
+            </div>
+            <div class="arch-arrow"><i class="fas fa-arrow-down"></i></div>
+            <div class="arch-layer">
+              <div class="arch-node api-node"><i class="fas fa-cloud"></i><span>API Gateway</span></div>
+            </div>
+            <div class="arch-arrow"><i class="fas fa-arrow-down"></i></div>
+            <div class="arch-layer arch-layer-multi">
+              <div class="arch-node lambda-node"><i class="fas fa-bolt"></i><span>Lambda</span></div>
+              <div class="arch-node sns-node"><i class="fas fa-bell"></i><span>SNS</span></div>
+            </div>
+            <div class="arch-arrow"><i class="fas fa-arrow-down"></i></div>
+            <div class="arch-layer arch-layer-multi">
+              <div class="arch-node db-node"><i class="fas fa-database"></i><span>DynamoDB</span></div>
+              <div class="arch-node s3-node"><i class="fas fa-cloud-upload-alt"></i><span>S3</span></div>
+            </div>
+          </div>
+
+          <h4 style="margin-top:1.5rem"><i class="fab fa-aws"></i> AWS Services</h4>
+          <div class="aws-badges">
+            <span class="aws-badge"><i class="fas fa-bolt"></i> Lambda</span>
+            <span class="aws-badge"><i class="fas fa-cloud"></i> API Gateway</span>
+            <span class="aws-badge"><i class="fas fa-database"></i> DynamoDB</span>
+            <span class="aws-badge"><i class="fas fa-box-open"></i> S3</span>
+            <span class="aws-badge"><i class="fas fa-bell"></i> SNS</span>
+            <span class="aws-badge"><i class="fas fa-file-alt"></i> Textract</span>
+            <span class="aws-badge"><i class="fas fa-brain"></i> Comprehend</span>
+            <span class="aws-badge"><i class="fas fa-eye"></i> Rekognition</span>
+            <span class="aws-badge"><i class="fas fa-microphone"></i> Transcribe</span>
+          </div>
+
+          <div class="proj-langs">
+            <span class="lang-tag py"><i class="fab fa-python"></i> Python</span>
+            <span class="lang-tag js"><i class="fab fa-js"></i> JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     CERTIFICATIONS SECTION
+═══════════════════════════════════════════════════════════ -->
+<section id="certifications" class="section certs-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Credentials</span>
+      <h2 class="section-title">Certifi<span class="gradient-text">cations</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="certs-grid">
+      <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="50">
+        <div class="cert-icon aws-cert"><i class="fab fa-aws"></i></div>
+        <div class="cert-info">
+          <h4>AWS Certified Developer</h4>
+          <p>Associate Level</p>
+          <span class="cert-badge verified">✓ Verified</span>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="cert-icon rh-cert"><i class="fab fa-redhat"></i></div>
+        <div class="cert-info">
+          <h4>RHCSA</h4>
+          <p>Red Hat Certified System Administrator</p>
+          <span class="cert-badge verified">✓ Verified</span>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="150">
+        <div class="cert-icon java-cert"><i class="fab fa-java"></i></div>
+        <div class="cert-info">
+          <h4>Oracle Java Foundations</h4>
+          <p>Oracle University</p>
+          <span class="cert-badge verified">✓ Verified</span>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="cert-icon py-cert"><i class="fab fa-python"></i></div>
+        <div class="cert-info">
+          <h4>Python Essentials</h4>
+          <p>Cisco Networking Academy</p>
+          <span class="cert-badge verified">✓ Verified</span>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="250">
+        <div class="cert-icon web-cert"><i class="fab fa-html5"></i></div>
+        <div class="cert-info">
+          <h4>HTML &amp; CSS Certification</h4>
+          <p>Web Development Fundamentals</p>
+          <span class="cert-badge verified">✓ Verified</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     CODING PROFILES SECTION
+═══════════════════════════════════════════════════════════ -->
+<section id="coding" class="section coding-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Problem Solving</span>
+      <h2 class="section-title">Coding <span class="gradient-text">Profiles</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- LeetCode Hero -->
+    <div class="lc-hero glass-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="lc-icon"><i class="fas fa-code"></i></div>
+      <div class="lc-info">
+        <h3>LeetCode</h3>
+        <p>Consistent problem solver with a focus on arrays, DP, graphs, and system design problems.</p>
+        <a href="https://leetcode.com/vivekkantipudi" target="_blank" class="btn-outline btn-sm">
+          View Profile <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="lc-stats">
+        <div class="lc-stat">
+          <span class="lc-num" data-count="200">0</span><span class="lc-plus">+</span>
+          <span class="lc-lbl">Problems Solved</span>
+        </div>
+        <div class="lc-chart-wrap">
+          <canvas id="lcChart" width="220" height="120"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Other Platforms -->
+    <div class="platforms-grid">
+      <div class="platform-card glass-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="plat-icon gfg-col"><i class="fas fa-leaf"></i></div>
+        <h4>GeeksForGeeks</h4>
+        <p>Active contributor with articles on Data Structures and Algorithms.</p>
+        <a href="https://auth.geeksforgeeks.org/user/vivekkantipudi" target="_blank" class="plat-link">
+          View Profile <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+
+      <div class="platform-card glass-card" data-aos="zoom-in" data-aos-delay="150">
+        <div class="plat-icon hr-col"><i class="fab fa-hackerrank"></i></div>
+        <h4>HackerRank</h4>
+        <p>Earned badges in Python, Java, and Problem Solving domains.</p>
+        <a href="https://www.hackerrank.com/vivekkantipudi" target="_blank" class="plat-link">
+          View Profile <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+
+      <div class="platform-card glass-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="plat-icon cc-col"><i class="fas fa-chess-knight"></i></div>
+        <h4>CodeChef</h4>
+        <p>Participated in monthly coding contests and ICPC-style rounds.</p>
+        <a href="https://www.codechef.com/users/vivekkantipudi" target="_blank" class="plat-link">
+          View Profile <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     EDUCATION SECTION
+═══════════════════════════════════════════════════════════ -->
+<section id="education" class="section education-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Academic Background</span>
+      <h2 class="section-title"><span class="gradient-text">Education</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="timeline">
+      <!-- College -->
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+        <div class="timeline-dot edu-dot"></div>
+        <div class="timeline-card glass-card">
+          <div class="tcard-header">
+            <div class="tcard-meta">
+              <span class="tcard-role">B.Tech – Computer Science &amp; Engineering</span>
+              <span class="tcard-company">
+                <i class="fas fa-university"></i> Aditya College of Engineering &amp; Technology
+              </span>
+            </div>
+            <span class="tcard-date"><i class="fas fa-calendar-alt"></i> 2023 – 2027</span>
+          </div>
+          <p class="edu-desc">
+            Pursuing a Bachelor of Technology in Computer Science, with a specialization in
+            Cloud Computing, Data Structures &amp; Algorithms, DBMS, and Operating Systems.
+            Active member of the department's Cloud Computing club.<br>
+            <strong>CGPA:</strong> 8.60
+          </p>
+          <div class="tcard-tags">
+            <span class="tag">Cloud Computing</span>
+            <span class="tag">DSA</span>
+            <span class="tag">DBMS</span>
+            <span class="tag">OS</span>
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Junior College -->
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+        <div class="timeline-dot edu-dot"></div>
+        <div class="timeline-card glass-card">
+          <div class="tcard-header">
+            <div class="tcard-meta">
+              <span class="tcard-role">Higher Secondary Education (MPC)</span>
+              <span class="tcard-company">
+                <i class="fas fa-school"></i> Narayana Junior College
+              </span>
+            </div>
+            <span class="tcard-date"><i class="fas fa-calendar-alt"></i> 2021 – 2023</span>
+          </div>
+          <p class="edu-desc">
+            Completed Class XI &amp; XII with Mathematics, Physics, and Chemistry (MPC stream).
+            Built strong analytical and problem-solving foundations that fuel my passion for engineering.<br>
+            <strong>Percentage:</strong> 91.8%
+          </p>
+          <div class="tcard-tags">
+            <span class="tag">Mathematics</span>
+            <span class="tag">Physics</span>
+            <span class="tag">Chemistry</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     CONTACT SECTION
+═══════════════════════════════════════════════════════════ -->
+<section id="contact" class="section contact-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Let's Talk</span>
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Info -->
+      <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
+        <h3>Let's Build Something Amazing Together</h3>
+        <p>
+          I'm currently open to <strong>full-time roles</strong>, <strong>internships</strong>,
+          and <strong>freelance cloud/DevOps projects</strong>. Whether you have a question
+          or just want to say hi — my inbox is always open!
+        </p>
+
+        <div class="contact-details">
+          <a href="mailto:vivekkantipudi09@gmail.com" class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <strong>Email</strong>
+              <span>vivekkantipudi09@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/vivek-vardhan-k-710b61290" target="_blank" class="contact-item">
+            <div class="contact-item-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <strong>LinkedIn</strong>
+              <span>vivek-vardhan-k-710b61290</span>
+            </div>
+          </a>
+          <a href="https://github.com/vivekkantipudi" target="_blank" class="contact-item">
+            <div class="contact-item-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <strong>GitHub</strong>
+              <span>vivekkantipudi</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="contact-form-wrap glass-card" data-aos="fade-left" data-aos-delay="200">
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="f-name" class="form-label">Full Name</label>
+            <input type="text" id="f-name" name="name" class="form-input" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="f-email" class="form-label">Email Address</label>
+            <input type="email" id="f-email" name="email" class="form-input" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="f-message" class="form-label">Message</label>
+            <textarea id="f-message" name="message" class="form-textarea" rows="5"
+              placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full" id="submit-btn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div id="form-feedback" class="form-feedback"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
